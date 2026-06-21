@@ -1,0 +1,7 @@
+/Users/mengzhou/technologies/java/redis-user-cache/src/main/java/com/demo/redisusercache/RedisUserCacheApplication.java
+/Users/mengzhou/technologies/java/redis-user-cache/src/main/java/com/demo/redisusercache/user/User.java
+/Users/mengzhou/technologies/java/redis-user-cache/src/main/java/com/demo/redisusercache/user/UserSimulator.java
+/Users/mengzhou/technologies/java/redis-user-cache/src/main/java/com/demo/redisusercache/user/UserController.java
+/Users/mengzhou/technologies/java/redis-user-cache/src/main/java/com/demo/redisusercache/config/RedisConfig.java
+/Users/mengzhou/technologies/java/redis-user-cache/src/main/java/com/demo/redisusercache/user/UserService.java
+/Users/mengzhou/technologies/java/redis-user-cache/src/main/java/com/demo/redisusercache/user/UserRepository.java
